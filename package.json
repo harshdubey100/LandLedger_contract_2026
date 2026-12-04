@@ -1,0 +1,17 @@
+{
+  "name": "land-ledger-contract",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "roles:assign": "hardhat run scripts/assign-roles.js --network sepolia",
+    "roles:check": "hardhat run scripts/check-roles.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0",
+    "chai": "^4.4.1",
+    "dotenv": "^16.4.5"
+  }
+}
